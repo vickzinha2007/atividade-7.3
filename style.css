@@ -1,0 +1,90 @@
+/* Fundo geral */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f0fa; /* Roxo bem clarinho */
+    color: #3d2352; /* Roxo petróleo para textos */
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalhos */
+h1, h2, h3 {
+    color: #7a4ca0; /* Roxo médio */
+    text-align: center;
+}
+
+/* Botões */
+button, input[type="submit"], input[type="button"] {
+    background-color: #9b5de5; /* Roxo vibrante, mas não forte demais */
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+button:hover, input[type="submit"]:hover, input[type="button"]:hover {
+    background-color: #b47de9; /* Roxo mais claro no hover */
+}
+
+/* Links */
+a {
+    color: #7a4ca0; /* Roxo médio */
+    font-weight: bold;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Tabelas */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+th {
+    background-color: #7a4ca0; /* Roxo */
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+/* Formulários */
+form {
+    width: 60%;
+    margin: 20px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #3d2352; /* Roxo escuro suave */
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+
